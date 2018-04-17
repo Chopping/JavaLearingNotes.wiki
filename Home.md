@@ -4,7 +4,7 @@
 
 ## 随笔：
 
-## 引用博客
+## 引用的资料
 
 ### Java 反射与注解：
 1. [秒懂，Java 注解 （Annotation）你可以这样学](https://blog.csdn.net/briblue/article/details/73824058)
@@ -14,3 +14,8 @@
 ### Java 基础篇：
 
 1. [Java 静态代码块和非静态代码块](https://blog.csdn.net/kunlyy/article/details/52176305)
+2. [数据区、代码区、栈区、堆区](https://blog.csdn.net/luckyzhoustar/article/details/42386629)
+
+### 其他：
+
+1.[句柄--百度百科](https://baike.baidu.com/item/%E5%8F%A5%E6%9F%84/3527587) 
