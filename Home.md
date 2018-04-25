@@ -25,6 +25,7 @@
 
 1. [Java 静态代码块和非静态代码块](https://blog.csdn.net/kunlyy/article/details/52176305)
 2. [数据区、代码区、栈区、堆区](https://blog.csdn.net/luckyzhoustar/article/details/42386629)
+1. [Javadoc oracel guide](https://docs.oracle.com/javase/8/docs/technotes/guides/javadoc/index.html)
 
 ### 其他：
 
