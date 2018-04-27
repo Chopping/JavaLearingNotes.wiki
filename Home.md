@@ -32,3 +32,4 @@
 
 1. [句柄--百度百科](https://baike.baidu.com/item/%E5%8F%A5%E6%9F%84/3527587) 
 1. [卷积是什么？ 知乎](https://www.zhihu.com/question/22298352)
+1. [卷积为什么叫[卷]积](https://www.zhihu.com/question/54677157/answer/141245297)
