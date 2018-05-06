@@ -9,7 +9,6 @@
 >函数应该返回新的长度 2, 并且原数组 nums 的前两个元素被修改为 1, 2。 
 >
 >你不需要考虑数组中超出新长度后面的元素。
-
 ```
 class Solution {
     // 去重函数，返回去重后数组的大小
@@ -49,7 +48,7 @@ class Solution {
 >
 >     因为这样属于同时参与了多笔交易，你必须在再次购买前出售掉之前的股票。
 
-&nbsp;&nbsp;解题思路：把给的数组内的每一个`递增序列`找出来，并且将每个序列的`最大最小值差`求和即得答案
+&nbsp;&nbsp;解题思路：把给的数组内的每一个`递增序列`找出来，并且将每个序列的`最大最小值差`求和即得答案。算法的空间复杂度为`O(1)`，时间复杂度为`O(n)`
 
 Code:
 ```
@@ -69,3 +68,52 @@ class Solution {
 }
 ```
 
+---
+3. 给定一个数组，将数组中的元素向右移动 k 个位置，其中 k 是非负数。
+
+### 示例：
+>输入: [1,2,3,4,5,6,7] 和 k = 3
+>
+>输出: [5,6,7,1,2,3,4]
+>
+>解释:
+>
+>     向右旋转 1 步: [7,1,2,3,4,5,6]
+>
+>     向右旋转 2 步: [6,7,1,2,3,4,5]
+>
+>     向右旋转 3 步: [5,6,7,1,2,3,4]
+
+解题：借鉴了[LeetCode】Rotate Array 旋转数组](https://blog.csdn.net/congduan/article/details/45222503)，里面提到了一个`三步翻转法`，出自*算法珠玑*。讲的就是如何原地将数组局部翻转，算法的空间复杂度为`O(1)`，时间复杂度为`O(n)`
+
+Code:
+```
+public void rotate(int[] nums, int k) {
+        // 三步翻转法 算法珠玑
+        // 处理输入参数
+        if(k==0||nums==null){
+            return;
+        }
+        k %= nums.length;
+        
+        // 开始翻转，先左后右，最后整体翻转。这里容易出现数组越界
+        for(int i = 0; i<(nums.length-k)/2;i++){
+            int temp = nums[i];
+            nums[i] = nums[nums.length - k - i - 1];
+            nums[nums.length - k - i - 1] = temp;
+        }
+        // 还比较容易出错的是判断条件 i < k/2 ，其中，边界应为大小的一半
+        for(int i = 0; i<k/2;i++){
+            int temp = nums[nums.length - k+i];
+            nums[nums.length - k+i] = nums[nums.length - i - 1];
+            nums[nums.length - i - 1] = temp;
+        }
+        
+        for(int i = 0; i<nums.length/2;i++){
+            int temp = nums[i];
+            nums[i] = nums[nums.length - i - 1];
+            nums[nums.length - i - 1] = temp;
+        }
+        
+    }
+```
