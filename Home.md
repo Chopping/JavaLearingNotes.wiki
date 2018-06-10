@@ -30,6 +30,7 @@
 2. [数据区、代码区、栈区、堆区](https://blog.csdn.net/luckyzhoustar/article/details/42386629)
 1. [Javadoc oracel guide](https://docs.oracle.com/javase/8/docs/technotes/guides/javadoc/index.html)
 1. [Java String内容不能改变的理解 String的值不能修改的理解](https://blog.csdn.net/guyuealian/article/details/50935168)
+1. [HashMap源码注解 之 静态工具方法hash()、tableSizeFor()（四）](https://blog.csdn.net/fan2012huan/article/details/51097331)
 
 ### 其他：
 
