@@ -31,6 +31,10 @@
 1. [Javadoc oracel guide](https://docs.oracle.com/javase/8/docs/technotes/guides/javadoc/index.html)
 1. [Java String内容不能改变的理解 String的值不能修改的理解](https://blog.csdn.net/guyuealian/article/details/50935168)
 1. [HashMap源码注解 之 静态工具方法hash()、tableSizeFor()（四）](https://blog.csdn.net/fan2012huan/article/details/51097331)
+1. [In HashMap why threshold value (The next size value at which to resize) is capacity * load factor. Why not as equal to size or capacity of map
+](https://stackoverflow.com/questions/27384261/in-hashmap-why-threshold-value-the-next-size-value-at-which-to-resize-is-capac)
+1.[What is the significance of load factor in HashMap?
+](https://stackoverflow.com/questions/10901752/what-is-the-significance-of-load-factor-in-hashmap)
 
 ### 其他：
 
